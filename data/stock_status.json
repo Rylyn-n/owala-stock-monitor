@@ -1,10 +1,14 @@
 {
   "current_status": "in_stock",
-  "last_checked": "2026-12-30T16:37:30+08:00",
+  "last_checked": "2026-12-31T00:30:44+08:00",
   "alerted": true,
-  "consecutive_errors": 4,
+  "consecutive_errors": 5,
   "product_url": "https://www.finders.com.tw/products/owala-sway-30oz-golf",
   "history": [
+    {
+      "time": "2026-12-31T00:30:44+08:00",
+      "status": "error"
+    },
     {
       "time": "2026-12-30T16:37:30+08:00",
       "status": "error"
